@@ -164,4 +164,4 @@ smallLink.addEventListener("click", function(event) {
     event.preventDefault();
     createTempleCards(temples.filter(temple => temple.area < 10000));
     document.querySelector("h1").textContent = "Small";
-});
+}); 
