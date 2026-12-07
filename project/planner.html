@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="David Orsinger">
+    <meta name="description" content="Plan your home theater system based on your room size, budget, and equipment preferences.">
+
+    <title>Home Theater Essentials - System Planner</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat&family=Roboto&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/project.css">
+    <script src="scripts/project.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Home Theater Essentials</h1>
+        <button id="menu" aria-label="Toggle navigation"></button>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="equipment.html">Equipment</a>
+            <a href="planner.html">System Planner</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Home Theater System Planner</h2>
+
+        <p>Use this form to help plan a home theater system that fits your needs and budget.</p>
+
+        <section>
+            <h3>System Preferences</h3>
+
+            <form id="planner-form">
+
+                <label for="room">Room Size</label>
+                <select id="room" name="room" required>
+                    <option value="">Select Room Size</option>
+                    <option value="small">Small Room</option>
+                    <option value="medium">Medium Room</option>
+                    <option value="large">Large Room</option>
+                </select>
+
+                <label for="budget">Budget</label>
+                <select id="budget" name="budget" required>
+                    <option value="">Select Budget</option>
+                    <option value="low">Under $1,000</option>
+                    <option value="medium">$1,000 - $5,000</option>
+                    <option value="high">Over $5,000</option>
+                </select>
+
+                <fieldset>
+                    <legend>Preferred Display</legend>
+
+                    <label>
+                        <input type="radio" name="display" value="tv" required>
+                        Television
+                    </label>
+
+                    <label>
+                        <input type="radio" name="display" value="projector">
+                        Projector
+                    </label>
+                </fieldset>
+
+                <label for="speakers">Speaker Configuration</label>
+                <select id="speakers" name="speakers" required>
+                    <option value="">Select Speaker Configuration</option>
+                    <option value="2.1">2.1 Stereo with Subwoofer</option>
+                    <option value="5.1">5.1 Surround Sound</option>
+                    <option value="7.1">7.1 Surround Sound</option>
+                </select>
+
+                <input type="submit" value="Create My System Plan">
+
+            </form>
+
+            <div id="results"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> David Orsinger</p>
+        <p id="lastModified"></p>
+        <a href="references.html">References</a>
+    </footer>
+
+</body>
+
+</html>
